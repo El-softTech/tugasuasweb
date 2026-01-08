@@ -47,7 +47,7 @@ export default function InputDaftarUlang() {
             alert("Daftar valid!");
         } else {
             alert("Daftar invalid! Silahkan daftar ulang.");
-            navigate("/ InputDaftarUlang");
+            navigate("/InputDaftarUlang");
         }
     };
 
